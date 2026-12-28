@@ -1,0 +1,31 @@
+{
+  "baseline": {
+    "reg_item": 10.0,
+    "reg_user": 5.0
+  },
+  "content": {
+    "w_genre": 1.0,
+    "w_tag": 1.0,
+    "w_year": 0.5,
+    "k": 30,
+    "shrink": 1.0
+  },
+  "knn": {
+    "k": 20,
+    "beta": 10.0,
+    "shrink": 1.0
+  },
+  "svd": {
+    "k": 10,
+    "reg": 0.2
+  },
+  "hybrid": {
+    "weights": [
+      0.0,
+      0.75,
+      0.25
+    ],
+    "conf": 2.0,
+    "pop_weight": 0.4
+  }
+}
